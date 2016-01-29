@@ -2,13 +2,14 @@
 
 ### Feedback from JotForm
 
-<small>Part of the *Feedback to Slack* scenario</small>
+Part of the *Feedback to Slack* scenario
 
 ### Sanitize Feedback from JotForm
 
 Replace personally identifiable information in feedback submissions from JotForm with asterisks.
-<small>Part of the *Feedback to Slack* scenario</small>
+
+Part of the *Feedback to Slack* scenario
 
 ### Feedback to Slack
 
-<small>Part of the *Feedback to Slack* scenario</small>
+Part of the *Feedback to Slack* scenario
